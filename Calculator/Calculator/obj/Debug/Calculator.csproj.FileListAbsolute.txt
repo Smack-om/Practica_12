@@ -1,0 +1,8 @@
+D:\source\repos\Calculator\Calculator\bin\Debug\Calculator.exe.config
+D:\source\repos\Calculator\Calculator\bin\Debug\Calculator.exe
+D:\source\repos\Calculator\Calculator\bin\Debug\Calculator.pdb
+D:\source\repos\Calculator\Calculator\obj\Debug\Calculator.csproj.AssemblyReference.cache
+D:\source\repos\Calculator\Calculator\obj\Debug\Calculator.csproj.CoreCompileInputs.cache
+D:\source\repos\Calculator\Calculator\obj\Debug\Calculator.exe
+D:\source\repos\Calculator\Calculator\obj\Debug\Calculator.pdb
+D:\source\repos\Calculator\Calculator\obj\Debug\Calculator.exe.config

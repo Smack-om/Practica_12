@@ -1,0 +1,8 @@
+D:\source\repos\Settings\Settings\bin\Debug\Settings.exe.config
+D:\source\repos\Settings\Settings\bin\Debug\Settings.exe
+D:\source\repos\Settings\Settings\bin\Debug\Settings.pdb
+D:\source\repos\Settings\Settings\obj\Debug\Settings.csproj.AssemblyReference.cache
+D:\source\repos\Settings\Settings\obj\Debug\Settings.csproj.CoreCompileInputs.cache
+D:\source\repos\Settings\Settings\obj\Debug\Settings.exe
+D:\source\repos\Settings\Settings\obj\Debug\Settings.pdb
+D:\source\repos\Settings\Settings\obj\Debug\Settings.exe.config

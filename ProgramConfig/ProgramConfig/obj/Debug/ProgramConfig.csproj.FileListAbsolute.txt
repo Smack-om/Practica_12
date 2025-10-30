@@ -1,0 +1,8 @@
+D:\source\repos\ProgramConfig\ProgramConfig\bin\Debug\ProgramConfig.exe.config
+D:\source\repos\ProgramConfig\ProgramConfig\bin\Debug\ProgramConfig.exe
+D:\source\repos\ProgramConfig\ProgramConfig\bin\Debug\ProgramConfig.pdb
+D:\source\repos\ProgramConfig\ProgramConfig\obj\Debug\ProgramConfig.csproj.AssemblyReference.cache
+D:\source\repos\ProgramConfig\ProgramConfig\obj\Debug\ProgramConfig.csproj.CoreCompileInputs.cache
+D:\source\repos\ProgramConfig\ProgramConfig\obj\Debug\ProgramConfig.exe
+D:\source\repos\ProgramConfig\ProgramConfig\obj\Debug\ProgramConfig.pdb
+D:\source\repos\ProgramConfig\ProgramConfig\obj\Debug\ProgramConfig.exe.config

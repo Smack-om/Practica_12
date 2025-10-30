@@ -1,0 +1,8 @@
+D:\source\repos\ObjectCounter\ObjectCounter\bin\Debug\ObjectCounter.exe.config
+D:\source\repos\ObjectCounter\ObjectCounter\bin\Debug\ObjectCounter.exe
+D:\source\repos\ObjectCounter\ObjectCounter\bin\Debug\ObjectCounter.pdb
+D:\source\repos\ObjectCounter\ObjectCounter\obj\Debug\ObjectCounter.csproj.AssemblyReference.cache
+D:\source\repos\ObjectCounter\ObjectCounter\obj\Debug\ObjectCounter.csproj.CoreCompileInputs.cache
+D:\source\repos\ObjectCounter\ObjectCounter\obj\Debug\ObjectCounter.exe
+D:\source\repos\ObjectCounter\ObjectCounter\obj\Debug\ObjectCounter.pdb
+D:\source\repos\ObjectCounter\ObjectCounter\obj\Debug\ObjectCounter.exe.config

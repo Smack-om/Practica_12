@@ -1,0 +1,8 @@
+D:\source\repos\Book\Book\bin\Debug\Book.exe.config
+D:\source\repos\Book\Book\bin\Debug\Book.exe
+D:\source\repos\Book\Book\bin\Debug\Book.pdb
+D:\source\repos\Book\Book\obj\Debug\Book.csproj.AssemblyReference.cache
+D:\source\repos\Book\Book\obj\Debug\Book.csproj.CoreCompileInputs.cache
+D:\source\repos\Book\Book\obj\Debug\Book.exe
+D:\source\repos\Book\Book\obj\Debug\Book.pdb
+D:\source\repos\Book\Book\obj\Debug\Book.exe.config
